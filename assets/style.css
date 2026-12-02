@@ -39,7 +39,8 @@ header.site .bar {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 16px 0;
+  padding-top: 16px;
+  padding-bottom: 16px;
 }
 
 .brand { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 700; font-size: 18px; }
@@ -53,7 +54,7 @@ header.site .bar {
 }
 .lang button[aria-pressed="true"] { background: #fff; color: var(--navy); }
 
-.hero { padding: 40px 0 56px; }
+.hero { padding-top: 40px; padding-bottom: 56px; }
 .hero h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin: 0 0 14px; }
 .hero p { font-size: 18px; color: #D6D9FF; margin: 0 0 24px; max-width: 620px; }
 .hero .icon { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 18px 40px rgba(0,0,0,.35); margin-bottom: 24px; }
@@ -88,6 +89,13 @@ li { margin: 4px 0; }
 table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
 th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--line); }
 th { color: var(--muted); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: .03em; }
+
+@media (max-width: 600px) {
+  .card { padding: 22px 18px; }
+  table { font-size: 14px; }
+  th, td { padding: 8px 6px; overflow-wrap: anywhere; hyphens: auto; }
+  th { font-size: 11px; letter-spacing: 0; }
+}
 
 code, pre { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 14px; }
 pre { background: #0F172A; color: #E2E8F0; padding: 14px 16px; border-radius: 12px; overflow-x: auto; }
