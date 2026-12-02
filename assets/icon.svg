@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="304" height="304" viewBox="76 76 304 304">
+<defs>
+	<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+	  <stop offset="0" stop-color="#12163A"/>
+	  <stop offset="0.55" stop-color="#232063"/>
+	  <stop offset="1" stop-color="#4338CA"/>
+	</linearGradient>
+	<radialGradient id="glow" cx="0.52" cy="0.66" r="0.45">
+	  <stop offset="0" stop-color="#7C3AED" stop-opacity="0.55"/>
+	  <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+	</radialGradient>
+	<radialGradient id="sheen" cx="0.2" cy="0.12" r="0.6">
+	  <stop offset="0" stop-color="#8F88FF" stop-opacity="0.28"/>
+	  <stop offset="1" stop-color="#8F88FF" stop-opacity="0"/>
+	</radialGradient>
+  </defs>
+  <rect width="456" height="456" fill="url(#bg)"/>
+  <rect width="456" height="456" fill="url(#sheen)"/>
+  <rect width="456" height="456" fill="url(#glow)"/>
+<!-- Smart shopping: a shopping bag with a falling price line that ends on the best price,
+       landing on the surface and rippling out as alerts; the sparkle marks the "smart" part.
+       Everything stays within the Android adaptive-icon safe zone (r = 139 around the centre). -->
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="0.5" stop-color="#8F88FF"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E4E6FF"/>
+    </linearGradient>
+    <linearGradient id="trend" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#A7F3D0"/>
+    </linearGradient>
+    <radialGradient id="splash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6EE7B7" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Ripples spreading from where the bag lands -->
+  <ellipse cx="228" cy="300" rx="84" ry="20" fill="url(#splash)"/>
+  <ellipse cx="228" cy="300" rx="108" ry="26" fill="none" stroke="url(#ring)" stroke-width="7" opacity="0.45"/>
+  <ellipse cx="228" cy="300" rx="84" ry="19" fill="none" stroke="url(#ring)" stroke-width="8" opacity="0.75"/>
+  <ellipse cx="228" cy="300" rx="58" ry="12" fill="none" stroke="url(#ring)" stroke-width="9"/>
+
+  <!-- Bag handle (drawn first so its ends tuck under the bag) -->
+  <path d="M198,182 V150 a30,30 0 0 1 60,0 V182" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"/>
+
+  <!-- Bag body, slightly wider at the base -->
+  <path d="M174,166 H282 Q293,166 294,177 L301,283 Q302,300 285,300 H171 Q154,300 155,283 L162,177 Q163,166 174,166 Z"
+        fill="url(#bag)"/>
+  <path d="M174,166 H282 Q293,166 294,177 L295,190 H161 L162,177 Q163,166 174,166 Z" fill="#D4D7FF"/>
+  <circle cx="198" cy="180" r="5" fill="#9CA3E8"/>
+  <circle cx="258" cy="180" r="5" fill="#9CA3E8"/>
+
+  <!-- Falling price inside the bag, ending on the best price -->
+  <polyline points="183,212 209,240 228,224 262,264" fill="none" stroke="url(#trend)" stroke-width="13"
+            stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="264" cy="266" r="13" fill="#10B981" stroke="#FFFFFF" stroke-width="4"/>
+
+  <!-- Smart sparkle -->
+  <path d="M318,112 Q318,136 342,136 Q318,136 318,160 Q318,136 294,136 Q318,136 318,112 Z" fill="url(#spark)"/>
+  <path d="M342,168 Q342,178 352,178 Q342,178 342,188 Q342,178 332,178 Q342,178 342,168 Z" fill="#FFFFFF" opacity="0.85"/>
+</svg>

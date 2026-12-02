@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealRippleBot – information for shops · DealRipple</title>
+<meta name="description" content="What DealRippleBot does, how it behaves and how a shop can opt out.">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/site.js"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+	<a class="brand" href="/"><img src="/assets/icon.svg" alt="">DealRipple</a>
+	<div class="lang" role="group" aria-label="Language"><button type="button" data-set-lang="bg">BG</button><button type="button" data-set-lang="en">EN</button></div>
+  </div>
+</header>
+
+<main class="wrap">
+<article class="card" data-l="bg">
+  <h1 class="page">DealRippleBot – информация за магазини</h1>
+  <p class="updated">DealRippleBot е роботът на приложението DealRipple за сравнение и следене на цени.</p>
+
+  <h2>Какво прави</h2>
+  <ul>
+	<li>Отваря публичната страница на продукт, когато потребител го търси или следи цената му.</li>
+	<li>Взима само факти: име на продукта, цена, валута, наличност, адрес на страницата и адрес на снимката. Описания и снимки не копира и не пази.</li>
+	<li>Бутонът в приложението води директно към продукта във вашия сайт. Не получаваме комисиона и никой магазин не плаща за място.</li>
+	<li>Не влиза в профили и страници зад вход, количка или поръчка.</li>
+  </ul>
+
+  <h2>Как се държи</h2>
+  <ul>
+	<li>Автоматичната проверка на следен продукт е най-често веднъж на час. Потребителят може да поиска и ръчна проверка.</li>
+	<li>Страници се отварят само при търсене или следене от потребител. Не обхождаме целия ви сайт.</li>
+	<li>При отказ (HTTP 403 или 429) по време на търсене не изпраща нови заявки към сайта поне 30 минути.</li>
+	<li>Не решава CAPTCHA и не заобикаля проверки за робот.</li>
+  </ul>
+
+  <h2>Как да го разпознаете</h2>
+  <p>Проверките на следените продукти се представят като:</p>
+  <pre>User-Agent: DealRippleBot/1.0</pre>
+  <p>Предстои всички заявки да използват този идентификатор и да спазват <code>robots.txt</code>.</p>
+
+  <h2>Как да го спрете</h2>
+  <p>Пишете на <a href="mailto:shops@dealripple.app">shops@dealripple.app</a> от домейна на магазина – махаме магазина до 2 работни дни. На същия адрес може да съобщите за грешна цена или да поискате корекция.</p>
+</article>
+
+<article class="card" data-l="en">
+  <h1 class="page">DealRippleBot – information for shops</h1>
+  <p class="updated">DealRippleBot is the crawler of the DealRipple price comparison and price tracking app.</p>
+
+  <h2>What it does</h2>
+  <ul>
+	<li>Opens a public product page when a user searches for the product or tracks its price.</li>
+	<li>Collects facts only: product name, price, currency, availability, page URL and image URL. It does not copy or store descriptions or images.</li>
+	<li>The button in the app links directly to the product on your website. We take no commission and no shop pays for placement.</li>
+	<li>Never accesses accounts, pages behind a login, carts or checkout.</li>
+  </ul>
+
+  <h2>How it behaves</h2>
+  <ul>
+	<li>Automatic checks of a tracked product run at most once per hour. A user can also request a manual check.</li>
+	<li>Pages are opened only when a user searches or tracks a product. We do not crawl your whole site.</li>
+	<li>On refusal (HTTP 403 or 429) during search, it sends no further requests to that site for at least 30 minutes.</li>
+	<li>Never solves CAPTCHAs and never bypasses bot challenges.</li>
+  </ul>
+
+  <h2>How to recognise it</h2>
+  <p>Checks of tracked products identify as:</p>
+  <pre>User-Agent: DealRippleBot/1.0</pre>
+  <p>All requests will soon use this identifier and obey <code>robots.txt</code>.</p>
+
+  <h2>How to opt out</h2>
+  <p>Email <a href="mailto:shops@dealripple.app">shops@dealripple.app</a> from your shop's domain – we remove the shop within 2 business days. Use the same address to report a wrong price or request a correction.</p>
+</article>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+	<nav>
+	  <a href="/support/"><span data-l="bg">Поддръжка</span><span data-l="en">Support</span></a>
+	  <a href="/privacy/"><span data-l="bg">Поверителност</span><span data-l="en">Privacy</span></a>
+	  <a href="/terms/"><span data-l="bg">Общи условия</span><span data-l="en">Terms</span></a>
+	  <a href="/delete-account/"><span data-l="bg">Изтриване на акаунт</span><span data-l="en">Delete account</span></a>
+	  <a href="/bot/"><span data-l="bg">За магазини (бот)</span><span data-l="en">For shops (bot)</span></a>
+	  <a href="/imprint/"><span data-l="bg">Импресум</span><span data-l="en">Imprint</span></a>
+	</nav>
+	© 2026 DealRipple
+  </div>
+</footer>
+</body>
+</html>
