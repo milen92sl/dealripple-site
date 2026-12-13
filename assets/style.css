@@ -348,7 +348,7 @@ section { margin-bottom: 110px; scroll-margin-top: 100px; }
 .plan h3 { margin: 0; font-size: 20px; }
 .plan .price { margin: 14px 0 4px; font-size: 38px; font-weight: 800; letter-spacing: -.02em; }
 .plan .price small { font-size: 15px; color: var(--muted); font-weight: 600; letter-spacing: 0; }
-.plan .yearly { color: var(--faint); font-size: 13px; min-height: 20px; margin: 0 0 6px; }
+.plan .yearly { color: var(--muted); font-size: 14px; margin: 8px 0 4px; }
 .plan ul { list-style: none; padding: 0; margin: 14px 0 0; }
 .plan li { display: flex; gap: 10px; margin: 10px 0; color: var(--text); font-size: 15px; }
 .plan li::before { content: ""; flex: none; width: 18px; height: 18px; margin-top: 3px; border-radius: 50%; background: var(--accent-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23A5A0FF' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center / 11px no-repeat; }
