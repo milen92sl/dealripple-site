@@ -419,12 +419,17 @@ footer.site .copy { width: 100%; display: flex; flex-wrap: wrap; justify-content
 @keyframes blink { 50% { opacity: 0; } }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 
+/* Reduced motion (also on when a phone has "Remove animations", power saving or animation scale off):
+   keep the brand's slow ripples, the price chart, the alert and soft fades, but nothing floats or slides. */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition: none !important; }
-  .ring.pulse { display: none; }
-  .chart .line { stroke-dashoffset: 0; }
-  .toast { transform: none; opacity: 1; }
-  .js .reveal { opacity: 1; transform: none; }
+  html { scroll-behavior: auto; }
+  .orb img, .chip, .stage .drop::after { animation: none; }
+  .ring.pulse { animation-duration: 6s; }
+  .ring.pulse.teal { animation-delay: 3s; }
+  .js .reveal { transform: none; }
+  .stage.swap .chip.a, .stage.swap .chip.b, .stage.swap .chip.best, .stage.swap .chip.c { transform: none; }
+  .feature:hover, .btn:hover { transform: none; }
+  .toast { transform: none; }
 }
 
 /* ---------- Responsive ---------- */
