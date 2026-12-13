@@ -2,9 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>DealRipple · Smart price tracking across Europe</title>
 <meta name="description" content="DealRipple compares the price of the same product across online shops, sorts offers from the lowest price and notifies you about every price change.">
+<meta name="theme-color" content="#0E1134">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DealRipple · Smart price tracking across Europe">
+<meta property="og:description" content="Find the best price locally and across Europe, sorted from the lowest. Get an alert whenever it changes.">
+<meta property="og:url" content="https://dealripple.app/">
+<meta property="og:image" content="https://dealripple.app/assets/icon-512.png">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/icon-512.png">
 <link rel="stylesheet" href="/assets/style.css">
@@ -12,66 +19,352 @@
 </head>
 <body>
 <header class="site">
-  <div class="wrap bar">
-	<a class="brand" href="/"><img src="/assets/icon.svg" alt="">DealRipple</a>
-	<div class="lang" role="group" aria-label="Language"><button type="button" data-set-lang="bg">BG</button><button type="button" data-set-lang="en">EN</button></div>
-  </div>
-  <div class="wrap hero">
-	<img class="icon" src="/assets/icon.svg" alt="DealRipple">
-	<div data-l="bg">
-	  <h1>Пазарувай умно. Открий най-добрата оферта, без да се налага постоянно да следиш цените.</h1>
-	  <p>DealRipple намира продукта, който търсиш, в онлайн магазините, подрежда офертите от най-ниската към най-високата цена и те известява при всяка промяна на цената.</p>
-	</div>
-	<div data-l="en">
-	  <h1>Shop smart. Find the best deal without having to watch prices all the time.</h1>
-	  <p>DealRipple finds the product you are looking for in online shops, sorts the offers from the lowest to the highest price and notifies you whenever the price changes.</p>
-	</div>
-	<div class="badges">
-	  <span class="badge"><span data-l="bg">Очаквайте скоро в App Store</span><span data-l="en">Coming soon to the App Store</span></span>
-	  <span class="badge"><span data-l="bg">Очаквайте скоро в Google Play</span><span data-l="en">Coming soon to Google Play</span></span>
+  <div class="wrap">
+	<div class="bar">
+	  <a class="brand" href="/"><img src="/assets/icon.svg" alt="">DealRipple</a>
+	  <nav class="nav-links" aria-label="Sections">
+		<a href="#features"><span data-l="bg">Функции</span><span data-l="en">Features</span></a>
+		<a href="#how"><span data-l="bg">Как работи</span><span data-l="en">How it works</span></a>
+		<a href="#plans"><span data-l="bg">Планове</span><span data-l="en">Plans</span></a>
+		<a href="/support/"><span data-l="bg">Поддръжка</span><span data-l="en">Support</span></a>
+	  </nav>
+	  <div class="lang" role="group" aria-label="Language"><button type="button" data-set-lang="bg">BG</button><button type="button" data-set-lang="en">EN</button></div>
 	</div>
   </div>
 </header>
 
 <main class="wrap">
-  <div class="grid">
-	<div class="card">
-	  <div data-l="bg"><h3>Търсене в Европа</h3><p>Търси локално – в магазините на твоята държава, или глобално – в магазини в цяла Европа.</p></div>
-	  <div data-l="en"><h3>Search across Europe</h3><p>Search locally – in the shops of your country, or globally – in shops across Europe.</p></div>
+
+  <!-- Hero: the app's Welcome screen. -->
+  <div class="hero">
+	<div class="copy">
+	  <span class="eyebrow"><span data-l="bg">✦ ВАШЕТО ЦЕНОВО ПРЕДИМСТВО</span><span data-l="en">✦ YOUR PRICE ADVANTAGE</span></span>
+	  <div data-l="bg">
+		<h1>Пазарувай умно. Открий най-добрата оферта, без да се налага постоянно да следиш цените.</h1>
+		<p class="lead">DealRipple намира продукта, който търсиш, в онлайн магазините, подрежда офертите от най-ниската към най-високата цена и те известява при всяка промяна на цената.</p>
+	  </div>
+	  <div data-l="en">
+		<h1>Shop smart. Find the best deal without having to watch prices all the time.</h1>
+		<p class="lead">DealRipple finds the product you are looking for in online shops, sorts the offers from the lowest to the highest price and notifies you whenever the price changes.</p>
+	  </div>
+	  <div class="store-badges ctas">
+		<span class="store">
+		  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>
+		  <span><small data-l="bg">Очаквайте скоро в</small><small data-l="en">Coming soon to the</small><b>App Store</b></span>
+		</span>
+		<span class="store">
+		  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5v17l13-8.5z"/></svg>
+		  <span><small data-l="bg">Очаквайте скоро в</small><small data-l="en">Coming soon to</small><b>Google Play</b></span>
+		</span>
+	  </div>
+	  <p class="trial"><span data-l="bg"><b>14 дни Max безплатно</b> за всеки нов профил · без карта</span><span data-l="en"><b>14 days of Max free</b> for every new account · no card needed</span></p>
 	</div>
-	<div class="card">
-	  <div data-l="bg"><h3>Най-изгодната цена – първа</h3><p>Офертите са подредени така, че най-изгодната цена винаги е на първо място. Обновените и употребяваните продукти са отделени от новите.</p></div>
-	  <div data-l="en"><h3>The best price comes first</h3><p>Offers are sorted so that the best price is always at the top. Refurbished and used items are kept apart from new ones.</p></div>
-	</div>
-	<div class="card">
-	  <div data-l="bg"><h3>Известие при всяка промяна</h3><p>Добави желания продукт за следене и получавай известие при всяка промяна в цената му.</p></div>
-	  <div data-l="en"><h3>Alert on every change</h3><p>Add the product you want to track and get a notification whenever its price changes.</p></div>
+
+	<div class="stage" id="stage" aria-hidden="true">
+	  <div class="search">
+		<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14z M20 20l-4-4"/></svg>
+		<span class="query">iPhone 18 Pro Max<span class="caret"></span></span>
+		<span class="scope">
+		  <button type="button" tabindex="-1" data-scope="local" aria-pressed="false"><span data-l="bg">Локално</span><span data-l="en">Local</span></button>
+		  <button type="button" tabindex="-1" data-scope="europe" aria-pressed="true"><span data-l="bg">Цяла Европа</span><span data-l="en">All of Europe</span></button>
+		</span>
+	  </div>
+	  <div class="drop"></div>
+	  <div class="orb-wrap">
+		<div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+		<div class="ring pulse"></div><div class="ring pulse teal"></div>
+		<div class="orb"><img src="/assets/bag.svg" alt=""></div>
+	  </div>
+	  <div class="chip a"><small data-v="a-name"></small><b data-v="a-price">€1 549</b></div>
+	  <div class="chip b"><small data-v="b-name"></small><b data-v="b-price">€1 499</b></div>
+	  <div class="chip c"><small data-v="c-name"></small><b data-v="c-price">€1 449</b></div>
+	  <div class="chip best"><small><span data-l="bg">Най-добра цена</span><span data-l="en">Best price</span></small><b data-v="best-price">€1 449</b></div>
+	  <div class="chip alert">
+		<span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9z M13.73 21a2 2 0 0 1-3.46 0"/></svg></span>
+		<span><span data-l="bg">Спад на цената</span><span data-l="en">Price drop</span> <em>−€50</em></span>
+	  </div>
 	</div>
   </div>
 
-  <div class="card" style="margin-top:16px">
-	<div data-l="bg">
-	  <h3>Честно сравнение</h3>
-	  <p>DealRipple сравнява цените на един и същ продукт в онлайн магазините. Ние не продаваме – бутонът „Към магазина“ води направо към продукта в сайта на магазина. Никой магазин не плаща за по-добро място в класирането. Ако не можем да потвърдим дадена цена, казваме това ясно.</p>
-	</div>
-	<div data-l="en">
-	  <h3>Fair comparison</h3>
-	  <p>DealRipple compares the prices of the same product across online shops. We do not sell anything – “Go to shop” takes you straight to the product on the shop's own website. No shop pays for a better position. When we cannot confirm a price, we say so clearly.</p>
-	</div>
+  <!-- Trust strip, as under the Welcome hero. -->
+  <div class="stats reveal">
+	<div class="glass stat"><b data-l="bg">Авто</b><b data-l="en">Auto</b><span data-l="bg">проверки на цени</span><span data-l="en">price checks</span></div>
+	<div class="glass stat"><b data-l="bg">БГ + Европа</b><b data-l="en">Local + Europe</b><span data-l="bg">магазини</span><span data-l="en">stores</span></div>
+	<div class="glass stat"><b>↑↓</b><span data-l="bg">известия за цени</span><span data-l="en">price alerts</span></div>
+	<div class="glass stat"><b>0</b><span data-l="bg">реклами и тракери</span><span data-l="en">ads and trackers</span></div>
   </div>
+
+  <!-- Features -->
+  <section id="features">
+	<div class="sec-head reveal">
+	  <span class="kicker"><span data-l="bg">По-малко гадаене</span><span data-l="en">Less guesswork</span></span>
+	  <h2 data-l="bg">Цените се променят постоянно — и тихо.</h2>
+	  <h2 data-l="en">Prices change constantly — and quietly.</h2>
+	  <p data-l="bg">Един продукт. Различни цени. Сравнете офертите на едно място, подредени от най-ниската цена; цена, която не сме успели да прочетем, е ясно отбелязана.</p>
+	  <p data-l="en">One product. Different prices. Compare offers in one place, lowest price first; a price we could not read is clearly marked.</p>
+	</div>
+	<div class="features">
+	  <div class="glass feature reveal">
+		<div class="ico sky"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M3 12h18 M12 3a14 14 0 0 1 0 18 M12 3a14 14 0 0 0 0 18"/></svg></div>
+		<div data-l="bg"><h3>Търсене в Европа</h3><p>Търси локално – в магазините на твоята държава, или глобално – в магазини в цяла Европа.</p></div>
+		<div data-l="en"><h3>Search across Europe</h3><p>Search locally – in the shops of your country, or globally – in shops across Europe.</p></div>
+	  </div>
+	  <div class="glass feature reveal">
+		<div class="ico teal"><svg viewBox="0 0 24 24"><path d="M4 6h16 M4 12h10 M4 18h5 M18 11v8 M15 16l3 3 3-3"/></svg></div>
+		<div data-l="bg"><h3>Най-изгодната цена – първа</h3><p>Офертите са подредени така, че най-изгодната цена винаги е на първо място. Обновените и употребяваните продукти са отделени от новите.</p></div>
+		<div data-l="en"><h3>The best price comes first</h3><p>Offers are sorted so that the best price is always at the top. Refurbished and used items are kept apart from new ones.</p></div>
+	  </div>
+	  <div class="glass feature reveal">
+		<div class="ico gold"><svg viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9z M13.73 21a2 2 0 0 1-3.46 0"/></svg></div>
+		<div data-l="bg"><h3>Известие при всяка промяна</h3><p>Добави желания продукт за следене и получавай известие при всяка промяна в цената му.</p></div>
+		<div data-l="en"><h3>Alert on every change</h3><p>Add the product you want to track and get a notification whenever its price changes.</p></div>
+	  </div>
+	  <div class="glass feature reveal">
+		<div class="ico violet"><svg viewBox="0 0 24 24"><path d="M3 3v18h18 M7 15l4-4 3 3 6-7"/></svg></div>
+		<div data-l="bg"><h3>История на цената</h3><p>Вижте как се е движила цената за 7, 30, 90 или 365 дни и купете в точния момент.</p></div>
+		<div data-l="en"><h3>Price history</h3><p>See how the price moved over 7, 30, 90 or 365 days and buy at the right moment.</p></div>
+	  </div>
+	  <div class="glass feature reveal">
+		<div class="ico rose"><svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71 M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
+		<div data-l="bg"><h3>Следене по линк</h3><p>Видяхте продукт в сайта на магазин? Поставете линка и DealRipple ще следи цената му вместо вас.</p></div>
+		<div data-l="en"><h3>Track by link</h3><p>Spotted a product on a shop's website? Paste the link and DealRipple will watch its price for you.</p></div>
+	  </div>
+	  <div class="glass feature reveal">
+		<div class="ico teal"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z M9 12l2 2 4-4"/></svg></div>
+		<div data-l="bg"><h3>Без реклами и тракери</h3><p>Не показваме реклами и не използваме рекламни идентификатори или бисквитки за проследяване.</p></div>
+		<div data-l="en"><h3>No ads, no trackers</h3><p>We show no ads and use no advertising identifiers or tracking cookies.</p></div>
+	  </div>
+	</div>
+  </section>
+
+  <!-- Discover: sorted offers -->
+  <section>
+	<div class="split">
+	  <div class="copy reveal">
+		<span class="kicker"><span data-l="bg">Търсене</span><span data-l="en">Search</span></span>
+		<h2 data-l="bg">Едно търсене. Всички оферти, от най-ниската цена.</h2>
+		<h2 data-l="en">One search. Every offer, lowest price first.</h2>
+		<p class="lead" data-l="bg">Изберете „Локално“ за магазините във вашата държава или „Цяла Европа“ и DealRipple подрежда офертите от най-ниската цена. Най-добрата оферта е отбелязана веднага.</p>
+		<p class="lead" data-l="en">Choose “Local” for the shops in your country or “All of Europe”, and DealRipple sorts the offers from the lowest price. The best offer is marked right away.</p>
+		<ul class="checks" data-l="bg">
+		  <li>Нови, обновени и употребявани продукти – отделно</li>
+		  <li>„Виж в сайта“ води направо към продукта в магазина</li>
+		  <li>„Следи цената“ с едно докосване</li>
+		</ul>
+		<ul class="checks" data-l="en">
+		  <li>New, refurbished and used items kept apart</li>
+		  <li>“View on site” takes you straight to the product in the shop</li>
+		  <li>“Track price” with a single tap</li>
+		</ul>
+	  </div>
+	  <div class="reveal">
+		<div class="phone" aria-hidden="true">
+		  <div class="screen">
+			<div class="s-title"><span data-l="bg">Открий</span><span data-l="en">Discover</span></div>
+			<div class="s-search">
+			  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14z M20 20l-4-4"/></svg>
+			  <span>iPhone 18 Pro Max</span>
+			</div>
+			<div class="s-scope"><span><span data-l="bg">Локално</span><span data-l="en">Local</span></span><span class="on"><span data-l="bg">Цяла Европа</span><span data-l="en">All of Europe</span></span></div>
+			<div class="s-meta"><span data-l="bg">12 оферти · ново</span><span data-l="en">12 offers · new</span><span data-l="bg">Цена ↑</span><span data-l="en">Price ↑</span></div>
+			<div class="offer best">
+			  <div class="logo" style="background:linear-gradient(135deg,#0D9488,#5EEAD4)"><span data-l="bg">Б</span><span data-l="en">B</span></div>
+			  <div class="n"><span class="tag"><span data-l="bg">Най-добра цена</span><span data-l="en">Best price</span></span><span data-l="bg">Магазин Б</span><span data-l="en">Shop B</span><small data-l="bg">Германия · доставка до БГ</small><small data-l="en">Germany · ships to BG</small></div>
+			  <div class="p">€1 449</div>
+			  <div class="actions"><span class="pri"><span data-l="bg">Следи цената</span><span data-l="en">Track price</span></span><span class="sec"><span data-l="bg">Виж в сайта</span><span data-l="en">View on site</span></span></div>
+			</div>
+			<div class="offer">
+			  <div class="logo" style="background:linear-gradient(135deg,#5146C8,#7C6CFF)"><span data-l="bg">А</span><span data-l="en">A</span></div>
+			  <div class="n"><span data-l="bg">Магазин А</span><span data-l="en">Shop A</span><small data-l="bg">България</small><small data-l="en">Bulgaria</small></div>
+			  <div class="p">€1 499<small>€1 549</small></div>
+			</div>
+			<div class="offer">
+			  <div class="logo" style="background:linear-gradient(135deg,#B45309,#FCD34D)"><span data-l="bg">В</span><span data-l="en">C</span></div>
+			  <div class="n"><span data-l="bg">Магазин В</span><span data-l="en">Shop C</span><small data-l="bg">Австрия</small><small data-l="en">Austria</small></div>
+			  <div class="p">€1 519</div>
+			</div>
+			<div class="offer">
+			  <div class="logo" style="background:linear-gradient(135deg,#BE185D,#FDA4AF)"><span data-l="bg">Г</span><span data-l="en">D</span></div>
+			  <div class="n"><span data-l="bg">Магазин Г</span><span data-l="en">Shop D</span><small data-l="bg">България</small><small data-l="en">Bulgaria</small></div>
+			  <div class="p">€1 549</div>
+			</div>
+			<div class="s-nav"><i class="on"></i><i></i><i></i><i></i></div>
+		  </div>
+		</div>
+	  </div>
+	</div>
+  </section>
+
+  <!-- Tracked: history + alert -->
+  <section>
+	<div class="split flip">
+	  <div class="copy reveal">
+		<span class="kicker"><span data-l="bg">Вашият списък работи за вас</span><span data-l="en">Your watchlist, working for you</span></span>
+		<h2 data-l="bg">Намирането на най-добрата цена – без усилие.</h2>
+		<h2 data-l="en">Make finding the best price effortless.</h2>
+		<p class="lead" data-l="bg">Запазете важното и следете историята на цената. Вижте поскъпвания и поевтинявания, без да проверявате всеки магазин.</p>
+		<p class="lead" data-l="en">Save what matters and follow its price history. See rises and drops without checking every store by hand.</p>
+		<ul class="checks" data-l="bg">
+		  <li>Автоматични проверки на цената във фонов режим</li>
+		  <li>Push известие при поевтиняване или поскъпване</li>
+		  <li>Списъци за подаръци, дома, техника – както ви е удобно</li>
+		</ul>
+		<ul class="checks" data-l="en">
+		  <li>Automatic price checks in the background</li>
+		  <li>Push alert when the price drops or rises</li>
+		  <li>Lists for gifts, home, tech – whatever suits you</li>
+		</ul>
+	  </div>
+	  <div class="reveal">
+		<div class="phone" aria-hidden="true">
+		  <div class="screen tracked">
+			<div class="toast">
+			  <img src="/assets/icon.svg" alt="">
+			  <div><b>DealRipple</b><span data-l="bg">iPhone 18 Pro Max поевтиня с €50 – сега €1 449</span><span data-l="en">iPhone 18 Pro Max dropped by €50 – now €1 449</span></div>
+			  <small data-l="bg">сега</small><small data-l="en">now</small>
+			</div>
+			<div class="s-title"><span data-l="bg">Следени</span><span data-l="en">Tracked</span></div>
+			<div class="track-card">
+			  <div class="track-head">
+				<div class="thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
+				<div class="n">iPhone 18 Pro Max<small data-l="bg">Магазин Б · проверено преди 12 мин</small><small data-l="en">Shop B · checked 12 min ago</small></div>
+				<span class="pill">−3,3%</span>
+			  </div>
+			  <div class="big-price"><b>€1 449</b><s>€1 499</s></div>
+			  <div class="ranges"><span>7</span><span class="on">30</span><span>90</span><span>365</span></div>
+			  <svg class="chart" viewBox="0 0 280 130" preserveAspectRatio="none">
+				<defs>
+				  <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7C6CFF" stop-opacity=".45"/><stop offset="1" stop-color="#7C6CFF" stop-opacity="0"/></linearGradient>
+				  <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A5A0FF"/><stop offset="1" stop-color="#5EEAD4"/></linearGradient>
+				</defs>
+				<path d="M0,60 L35,52 L70,58 L105,38 L140,44 L175,40 L210,70 L245,84 L280,96 L280,130 L0,130 Z" fill="url(#area)"/>
+				<path class="line" d="M0,60 L35,52 L70,58 L105,38 L140,44 L175,40 L210,70 L245,84 L280,96" fill="none" stroke="url(#stroke)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+				<circle cx="276" cy="95" r="5" fill="#5EEAD4" stroke="#fff" stroke-width="2"/>
+			  </svg>
+			</div>
+			<div class="mini-row"><span><span data-l="bg">Безжични слушалки</span><span data-l="en">Wireless headphones</span><small data-l="bg">Магазин А</small><small data-l="en">Shop A</small></span><span class="down">€329 ↓</span></div>
+			<div class="mini-row"><span><span data-l="bg">Прахосмукачка</span><span data-l="en">Vacuum cleaner</span><small data-l="bg">Магазин Г</small><small data-l="en">Shop D</small></span><span class="up">€699 ↑</span></div>
+			<div class="s-nav"><i></i><i class="on"></i><i></i><i></i></div>
+		  </div>
+		</div>
+	  </div>
+	</div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how">
+	<div class="sec-head reveal">
+	  <span class="kicker"><span data-l="bg">Как работи</span><span data-l="en">How it works</span></span>
+	  <h2 data-l="bg">Три стъпки до най-добрата цена</h2>
+	  <h2 data-l="en">Three steps to the best price</h2>
+	</div>
+	<div class="steps-grid">
+	  <div class="glass step reveal">
+		<div class="num">1</div>
+		<div data-l="bg"><h3>Потърсете веднъж</h3><p>Потърсете продукт във вашата държава или в цяла Европа и вижте офертите, подредени по цена.</p></div>
+		<div data-l="en"><h3>Search once</h3><p>Look for a product in your country or across Europe and see the offers ranked by price.</p></div>
+	  </div>
+	  <div class="glass step reveal">
+		<div class="num">2</div>
+		<div data-l="bg"><h3>Следете важното</h3><p>Добавете продукти към списъка си и ние ще ги проверяваме вместо вас.</p></div>
+		<div data-l="en"><h3>Track what matters</h3><p>Add products to your watchlist and we keep checking them for you in the background.</p></div>
+	  </div>
+	  <div class="glass step reveal">
+		<div class="num">3</div>
+		<div data-l="bg"><h3>Купете в точния момент</h3><p>Вижте пълната история на цената и получавайте известие при поевтиняване или поскъпване, за да купувате уверено.</p></div>
+		<div data-l="en"><h3>Buy at the right moment</h3><p>See the full price history and get an alert when the price drops or rises, so you buy with confidence.</p></div>
+	  </div>
+	</div>
+  </section>
+
+  <!-- Fair comparison -->
+  <section>
+	<div class="glass fair reveal">
+	  <div class="seal"><svg viewBox="0 0 24 24"><path d="M12 3v18 M5 7h14 M5 7l-3 7a3.5 3.5 0 0 0 6 0z M19 7l-3 7a3.5 3.5 0 0 0 6 0z M8 21h8"/></svg></div>
+	  <div data-l="bg">
+		<h2>Честно сравнение</h2>
+		<p>DealRipple сравнява цените на един и същ продукт в онлайн магазините. Ние не продаваме – бутонът „Към магазина“ води направо към продукта в сайта на магазина. Никой магазин не плаща за по-добро място в класирането. Ако не можем да потвърдим дадена цена, казваме това ясно.</p>
+	  </div>
+	  <div data-l="en">
+		<h2>Fair comparison</h2>
+		<p>DealRipple compares the prices of the same product across online shops. We do not sell anything – “Go to shop” takes you straight to the product on the shop's own website. No shop pays for a better position. When we cannot confirm a price, we say so clearly.</p>
+	  </div>
+	</div>
+  </section>
+
+  <!-- Plans: values from PlanCatalog in the app. -->
+  <section id="plans">
+	<div class="sec-head reveal">
+	  <span class="kicker"><span data-l="bg">Планове</span><span data-l="en">Plans</span></span>
+	  <h2 data-l="bg">Започнете безплатно. Надградете, когато поискате.</h2>
+	  <h2 data-l="en">Start free. Upgrade whenever you like.</h2>
+	  <p data-l="bg">Всеки нов профил получава 14 дни план Max безплатно, без данни за плащане.</p>
+	  <p data-l="en">Every new account gets 14 days of the Max plan free, without payment details.</p>
+	</div>
+	<div class="plans">
+	  <div class="glass plan reveal">
+		<h3>Free</h3>
+		<div class="price">€0</div>
+		<p class="yearly"><span data-l="bg">завинаги</span><span data-l="en">forever</span></p>
+		<ul data-l="bg"><li>3 следени продукта</li><li>Проверка на цената веднъж дневно</li><li>15 локални търсения на 30 дни</li><li>История на цената за 30 дни</li></ul>
+		<ul data-l="en"><li>3 tracked products</li><li>Price check once a day</li><li>15 local searches per 30 days</li><li>30 days of price history</li></ul>
+	  </div>
+	  <div class="glass plan reveal">
+		<h3>Pro</h3>
+		<div class="price">€2.99<small data-l="bg"> / месец</small><small data-l="en"> / month</small></div>
+		<p class="yearly"><span data-l="bg">или €24.99 на година</span><span data-l="en">or €24.99 a year</span></p>
+		<ul data-l="bg"><li>20 следени продукта</li><li>Проверка на цената на всеки 6 часа</li><li>50 локални + 20 търсения в Европа</li><li>История на цената за 90 дни</li></ul>
+		<ul data-l="en"><li>20 tracked products</li><li>Price check every 6 hours</li><li>50 local + 20 Europe-wide searches</li><li>90 days of price history</li></ul>
+	  </div>
+	  <div class="glass plan featured reveal">
+		<span class="ribbon"><span data-l="bg">14 ДНИ БЕЗПЛАТНО</span><span data-l="en">14 DAYS FREE</span></span>
+		<h3>Max</h3>
+		<div class="price">€5.99<small data-l="bg"> / месец</small><small data-l="en"> / month</small></div>
+		<p class="yearly"><span data-l="bg">или €49.99 на година</span><span data-l="en">or €49.99 a year</span></p>
+		<ul data-l="bg"><li>100 следени продукта</li><li>Проверка на цената на всеки 3 часа</li><li>150 локални + 50 търсения в Европа</li><li>История на цената за 365 дни</li><li>Смяна на държавата</li></ul>
+		<ul data-l="en"><li>100 tracked products</li><li>Price check every 3 hours</li><li>150 local + 50 Europe-wide searches</li><li>365 days of price history</li><li>Change your country</li></ul>
+	  </div>
+	</div>
+	<p class="plans-note"><span data-l="bg">Цените са с ДДС. В App Store и Google Play важи цената, показана в магазина за вашата държава. Подробности в <a href="/terms/">Общите условия</a>.</span><span data-l="en">Prices include VAT. In the App Store and Google Play, the price shown for your country applies. Details in the <a href="/terms/">Terms</a>.</span></p>
+  </section>
+
+  <!-- Closing CTA -->
+  <section>
+	<div class="glass cta reveal">
+	  <div class="bg-rings"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><div class="ring pulse"></div><div class="ring pulse teal"></div></div>
+	  <img class="app" src="/assets/icon.svg" alt="DealRipple">
+	  <h2 data-l="bg">Готови ли сте да спестявате?</h2>
+	  <h2 data-l="en">Ready to start saving?</h2>
+	  <p data-l="bg">Намерете първия си продукт – ние ще следим цената вместо вас.</p>
+	  <p data-l="en">Find your first product and let us watch the price for you.</p>
+	  <div class="store-badges">
+		<span class="store">
+		  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>
+		  <span><small data-l="bg">Очаквайте скоро в</small><small data-l="en">Coming soon to the</small><b>App Store</b></span>
+		</span>
+		<span class="store">
+		  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5v17l13-8.5z"/></svg>
+		  <span><small data-l="bg">Очаквайте скоро в</small><small data-l="en">Coming soon to</small><b>Google Play</b></span>
+		</span>
+	  </div>
+	</div>
+  </section>
 </main>
 
 <footer class="site">
   <div class="wrap">
-	<nav>
-	  <a href="/support/"><span data-l="bg">Поддръжка</span><span data-l="en">Support</span></a>
-	  <a href="/privacy/"><span data-l="bg">Поверителност</span><span data-l="en">Privacy</span></a>
-	  <a href="/terms/"><span data-l="bg">Общи условия</span><span data-l="en">Terms</span></a>
-	  <a href="/delete-account/"><span data-l="bg">Изтриване на акаунт</span><span data-l="en">Delete account</span></a>
-	  <a href="/bot/"><span data-l="bg">За магазини (бот)</span><span data-l="en">For shops (bot)</span></a>
-	  <a href="/imprint/"><span data-l="bg">Данни за доставчика</span><span data-l="en">Imprint</span></a>
-	</nav>
-	© 2026 DealRipple
+	<div class="glass foot">
+	  <a class="brand" href="/"><img src="/assets/icon.svg" alt="">DealRipple</a>
+	  <nav>
+		<a href="/support/"><span data-l="bg">Поддръжка</span><span data-l="en">Support</span></a>
+		<a href="/privacy/"><span data-l="bg">Поверителност</span><span data-l="en">Privacy</span></a>
+		<a href="/terms/"><span data-l="bg">Общи условия</span><span data-l="en">Terms</span></a>
+		<a href="/delete-account/"><span data-l="bg">Изтриване на акаунт</span><span data-l="en">Delete account</span></a>
+		<a href="/bot/"><span data-l="bg">За магазини (бот)</span><span data-l="en">For shops (bot)</span></a>
+		<a href="/imprint/"><span data-l="bg">Данни за доставчика</span><span data-l="en">Imprint</span></a>
+	  </nav>
+	  <div class="copy"><span>© 2026 DealRipple</span><span data-l="bg">Без реклами. Без тракери. Честно сравнение.</span><span data-l="en">No ads. No trackers. Fair comparison.</span></div>
+	</div>
   </div>
 </footer>
 </body>
