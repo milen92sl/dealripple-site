@@ -65,8 +65,7 @@
 	var stage = document.getElementById('stage');
 	if (stage) {
 	  fill(stage, 'europe');
-	  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-	  var timer = reduced ? null : setInterval(function () {
+	  var timer = setInterval(function () {
 		swap(stage, stage.getAttribute('data-scope') === 'europe' ? 'local' : 'europe');
 	  }, 5200);
 	  stage.addEventListener('click', function (event) {
