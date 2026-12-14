@@ -434,6 +434,41 @@ footer.site nav a { color: var(--muted); }
 footer.site nav a:hover { color: #fff; }
 footer.site .copy { width: 100%; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; border-top: 1px solid rgba(255,255,255,.08); padding-top: 16px; font-size: 13px; }
 
+/* Discover phone: searching. Loops every 9 s like a real search: the query and filters are locked (dimmed)
+   while the radar runs, then the results appear. Only transform and opacity animate. */
+.s-flow { position: relative; }
+.s-searching { position: absolute; left: 0; right: 0; top: 0; display: flex; flex-direction: column; align-items: center; gap: 6px;
+  padding: 4px 14px 16px; border-radius: 20px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14); text-align: center;
+  animation: s-searching 9s ease-in-out infinite; }
+.s-searching b { font-size: 13px; }
+.s-searching small { font-size: 11px; color: var(--muted); line-height: 1.4; }
+.s-results { animation: s-results 9s ease-in-out infinite; }
+.s-lock { animation: s-lock 9s ease-in-out infinite; }
+.radar { position: relative; width: 200px; height: 160px; overflow: hidden; }
+.radar > * { position: absolute; left: 50%; top: 50%; }
+.radar .rr { border-radius: 50%; border: 1px solid rgba(143,136,255,.3); }
+.radar .r1 { width: 144px; height: 144px; margin: -72px 0 0 -72px; }
+.radar .r2 { width: 104px; height: 104px; margin: -52px 0 0 -52px; border-color: rgba(143,136,255,.4); }
+.radar .beam { width: 144px; height: 144px; margin: -72px 0 0 -72px; border-radius: 50%;
+  background: conic-gradient(rgba(124,108,255,0) 0deg, rgba(143,136,255,.55) 70deg, rgba(124,108,255,0) 70.5deg); animation: spin 2.2s linear infinite; }
+.radar .blip { width: 7px; height: 7px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 8px var(--teal); opacity: 0; animation: blip 2.2s linear infinite; }
+.radar .shop { width: 22px; height: 22px; margin: -11px 0 0 -11px; border-radius: 7px; display: grid; place-items: center;
+  background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.35); color: #DCD8FF; opacity: 0; }
+.radar .shop svg { width: 12px; height: 12px; }
+.s-orb { width: 68px; height: 68px; margin: -34px 0 0 -34px; border-radius: 50%; display: grid; place-items: center;
+  background: radial-gradient(circle at 35% 30%, rgba(255,255,255,.32), rgba(124,108,255,.35) 55%, rgba(16,185,129,.2));
+  border: 1px solid rgba(255,255,255,.45); box-shadow: 0 10px 30px rgba(124,108,255,.45); animation: breathe 2.2s ease-in-out infinite; }
+.s-orb img { width: 30px; height: 36px; }
+.radar .s1 { animation: fly0 2.2s cubic-bezier(.55,0,1,.45) -0.00s infinite; }
+.radar .s2 { animation: fly1 2.2s cubic-bezier(.55,0,1,.45) -1.10s infinite; }
+.radar .s3 { animation: fly2 2.2s cubic-bezier(.55,0,1,.45) -0.73s infinite; }
+.radar .s4 { animation: fly3 2.2s cubic-bezier(.55,0,1,.45) -1.83s infinite; }
+.radar .s5 { animation: fly4 2.2s cubic-bezier(.55,0,1,.45) -0.35s infinite; }
+.radar .s6 { animation: fly5 2.2s cubic-bezier(.55,0,1,.45) -1.45s infinite; }
+.radar .b1 { margin: -33px 0 0 40px; animation-delay: -0.09s; }
+.radar .b2 { margin: 49px 0 0 -12px; animation-delay: -1.47s; }
+.radar .b3 { margin: -25px 0 0 -51px; animation-delay: -0.83s; }
+
 /* ---------- Motion ---------- */
 @keyframes ripple { 0% { opacity: .9; width: 190px; height: 190px; } 100% { opacity: 0; width: 460px; height: 460px; } }
 @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
@@ -441,6 +476,18 @@ footer.site .copy { width: 100%; display: flex; flex-wrap: wrap; justify-content
 @keyframes fall { 0% { top: 0; opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { top: 76px; opacity: 0; } }
 @keyframes blink { 50% { opacity: 0; } }
 @keyframes draw { to { stroke-dashoffset: 0; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes breathe { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+@keyframes blip { 0% { opacity: 1; transform: scale(1.4); } 3% { opacity: 1; transform: scale(1); } 64%, 100% { opacity: 0; transform: scale(1); } }
+@keyframes s-searching { 0%, 40% { opacity: 1; } 44%, 96% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes s-results { 0%, 40% { opacity: 0; transform: translateY(8px); } 46%, 94% { opacity: 1; transform: none; } 98%, 100% { opacity: 0; } }
+@keyframes s-lock { 0%, 40% { opacity: .5; } 44%, 96% { opacity: 1; } 100% { opacity: .5; } }
+@keyframes fly0 { 0% { opacity: 0; transform: translate(-83px,-42px); } 20% { opacity: 1; } 100% { opacity: 0; transform: translate(0,0) scale(.3); } }
+@keyframes fly1 { 0% { opacity: 0; transform: translate(83px,-35px); } 20% { opacity: 1; } 100% { opacity: 0; transform: translate(0,0) scale(.3); } }
+@keyframes fly2 { 0% { opacity: 0; transform: translate(-77px,43px); } 20% { opacity: 1; } 100% { opacity: 0; transform: translate(0,0) scale(.3); } }
+@keyframes fly3 { 0% { opacity: 0; transform: translate(80px,48px); } 20% { opacity: 1; } 100% { opacity: 0; transform: translate(0,0) scale(.3); } }
+@keyframes fly4 { 0% { opacity: 0; transform: translate(-14px,-67px); } 20% { opacity: 1; } 100% { opacity: 0; transform: translate(0,0) scale(.3); } }
+@keyframes fly5 { 0% { opacity: 0; transform: translate(18px,67px); } 20% { opacity: 1; } 100% { opacity: 0; transform: translate(0,0) scale(.3); } }
 
 /* Reduced motion (also on when a phone has "Remove animations", power saving or animation scale off):
    keep the brand's slow ripples, the price chart, the alert and soft fades, but nothing floats or slides. */
@@ -453,6 +500,7 @@ footer.site .copy { width: 100%; display: flex; flex-wrap: wrap; justify-content
   .stage.swap .chip.a, .stage.swap .chip.b, .stage.swap .chip.best, .stage.swap .chip.c { transform: none; }
   .feature:hover, .btn:hover { transform: none; }
   .toast { transform: none; }
+  .radar .beam, .radar .shop, .radar .blip, .s-orb { animation: none; }
 }
 
 /* ---------- Responsive ---------- */
