@@ -103,12 +103,35 @@ header.site .bar {
 .nav-links a { color: var(--muted); font-size: 14px; font-weight: 600; padding: 8px 14px; border-radius: 999px; }
 .nav-links a:hover { color: #fff; background: var(--glass); text-decoration: none; }
 
-.lang { display: flex; gap: 2px; background: rgba(0,0,0,.25); padding: 3px; border-radius: 999px; border: 1px solid rgba(255,255,255,.08); }
-.lang button {
-  border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 13px; font-weight: 700;
-  padding: 5px 13px; border-radius: 999px; cursor: pointer; transition: background .2s, color .2s;
+.lang { position: relative; flex: none; }
+.lang summary {
+  list-style: none; display: flex; align-items: center; gap: 8px; cursor: pointer; user-select: none;
+  padding: 7px 12px 7px 10px; border-radius: 999px; background: rgba(0,0,0,.25); border: 1px solid rgba(255,255,255,.08);
+  color: #fff; font-size: 13px; font-weight: 700; transition: background .2s;
 }
-.lang button[aria-pressed="true"] { background: rgba(124,108,255,.85); color: #fff; box-shadow: 0 4px 14px rgba(124,108,255,.45); }
+.lang summary::-webkit-details-marker { display: none; }
+.lang summary:hover, .lang[open] summary { background: rgba(124,108,255,.35); }
+.lang summary::after {
+  content: ""; width: 6px; height: 6px; margin: -3px 2px 0 0; opacity: .7;
+  border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); transition: transform .2s;
+}
+.lang[open] summary::after { transform: rotate(-135deg); margin-top: 3px; }
+.lang summary > span { display: flex; align-items: center; gap: 8px; }
+.lang-menu {
+  position: absolute; right: 0; top: calc(100% + 10px); z-index: 60; min-width: 196px;
+  display: grid; gap: 2px; padding: 6px; border-radius: 18px;
+  background: #14163d; border: 1px solid var(--glass-line);
+  -webkit-backdrop-filter: blur(20px) saturate(150%); backdrop-filter: blur(20px) saturate(150%);
+  box-shadow: 0 18px 40px rgba(4, 6, 24, .55);
+}
+.lang-menu button {
+  display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; cursor: pointer;
+  border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 14px; font-weight: 600;
+  padding: 10px 12px; border-radius: 12px; transition: background .2s, color .2s;
+}
+.lang-menu button:hover { background: var(--glass); color: #fff; }
+.lang-menu button[aria-pressed="true"] { background: rgba(124,108,255,.85); color: #fff; box-shadow: 0 4px 14px rgba(124,108,255,.45); }
+.flag { width: 20px; height: 14px; flex: none; border-radius: 3px; object-fit: cover; box-shadow: 0 0 0 1px rgba(255,255,255,.2); }
 
 /* ---------- Buttons ---------- */
 .btn {
@@ -469,6 +492,12 @@ footer.site .copy { width: 100%; display: flex; flex-wrap: wrap; justify-content
   footer.site .foot { padding: 22px 20px; }
 }
 
-/* Language switch: without JavaScript both languages stay visible. */
-html[data-lang="bg"] [data-l="en"],
-html[data-lang="en"] [data-l="bg"] { display: none !important; }
+/* Language switch: without JavaScript BG and EN stay visible. A block with no text in the
+   chosen language keeps its English text (site.js marks it .l-fb). */
+html:not([data-lang]) [data-l]:not([data-l="bg"]):not([data-l="en"]),
+html[data-lang="bg"] [data-l]:not([data-l="bg"]),
+html[data-lang="en"] [data-l]:not([data-l="en"]),
+html[data-lang="de"] [data-l]:not([data-l="de"]):not(.l-fb),
+html[data-lang="fr"] [data-l]:not([data-l="fr"]):not(.l-fb),
+html[data-lang="nl"] [data-l]:not([data-l="nl"]):not(.l-fb),
+html[data-lang="ru"] [data-l]:not([data-l="ru"]):not(.l-fb) { display: none !important; }
