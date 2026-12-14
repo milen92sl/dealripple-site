@@ -1,25 +1,50 @@
 (function () {
   var key = 'dr-lang';
+  var langs = ['bg', 'en', 'de', 'fr', 'nl', 'ru'];
+  var known = function (value) { return langs.indexOf(value) >= 0; };
   var query = new URLSearchParams(window.location.search).get('lang');
-  var lang = query === 'bg' || query === 'en' ? query : null;
+  var lang = known(query) ? query : null;
   try { lang = lang || window.localStorage.getItem(key); } catch (e) { }
-  if (lang !== 'bg' && lang !== 'en') {
-	lang = (navigator.language || 'en').toLowerCase().indexOf('bg') === 0 ? 'bg' : 'en';
+  if (!known(lang)) {
+	var device = (navigator.language || 'en').toLowerCase().slice(0, 2);
+	lang = known(device) ? device : 'en';
+  }
+
+  /* A block that has no text in the chosen language shows its English text instead. */
+  function markFallbacks(value) {
+	var english = document.querySelectorAll('[data-l="en"]');
+	for (var i = 0; i < english.length; i++) {
+	  var el = english[i];
+	  var missing = value !== 'bg' && value !== 'en' && !(el.parentNode && el.parentNode.querySelector(':scope > [data-l="' + value + '"]'));
+	  el.classList.toggle('l-fb', missing);
+	  if (missing) { el.setAttribute('lang', 'en'); } else { el.removeAttribute('lang'); }
+	}
   }
 
   function apply(value) {
 	document.documentElement.setAttribute('data-lang', value);
 	document.documentElement.lang = value;
 	try { window.localStorage.setItem(key, value); } catch (e) { }
+	markFallbacks(value);
 	var buttons = document.querySelectorAll('[data-set-lang]');
 	for (var i = 0; i < buttons.length; i++) {
 	  buttons[i].setAttribute('aria-pressed', buttons[i].getAttribute('data-set-lang') === value ? 'true' : 'false');
 	}
   }
 
+  function closeMenus(except) {
+	var menus = document.querySelectorAll('details.lang[open]');
+	for (var i = 0; i < menus.length; i++) { if (menus[i] !== except) { menus[i].removeAttribute('open'); } }
+  }
+
   document.addEventListener('click', function (event) {
-	var button = event.target.closest && event.target.closest('[data-set-lang]');
-	if (button) { apply(button.getAttribute('data-set-lang')); }
+	var target = event.target;
+	var button = target.closest && target.closest('[data-set-lang]');
+	if (button) { lang = button.getAttribute('data-set-lang'); apply(lang); closeMenus(null); return; }
+	closeMenus(target.closest ? target.closest('details.lang') : null);
+  });
+  document.addEventListener('keydown', function (event) {
+	if (event.key === 'Escape') { closeMenus(null); }
   });
 
   apply(lang);
@@ -34,18 +59,27 @@
 	europe: {
 	  bg: { a: 'Магазин А · България', b: 'Магазин Б · Германия', c: '12 оферти, подредени' },
 	  en: { a: 'Shop A · Bulgaria', b: 'Shop B · Germany', c: '12 offers, sorted' },
-	  prices: { a: '€1 549', b: '€1 499', c: { bg: 'от €1 449', en: 'from €1 449' }, best: '€1 449' }
+	  de: { a: 'Shop A · Bulgarien', b: 'Shop B · Deutschland', c: '12 Angebote, sortiert' },
+	  fr: { a: 'Boutique A · Bulgarie', b: 'Boutique B · Allemagne', c: '12 offres, triées' },
+	  nl: { a: 'Winkel A · Bulgarije', b: 'Winkel B · Duitsland', c: '12 aanbiedingen, gesorteerd' },
+	  ru: { a: 'Магазин A · Болгария', b: 'Магазин B · Германия', c: '12 предложений по цене' },
+	  prices: { a: '€1 549', b: '€1 499', c: { bg: 'от €1 449', en: 'from €1 449', de: 'ab €1 449', fr: 'dès €1 449', nl: 'vanaf €1 449', ru: 'от €1 449' }, best: '€1 449' }
 	},
 	local: {
 	  bg: { a: 'Магазин А · България', b: 'Магазин Г · България', c: '7 оферти, подредени' },
 	  en: { a: 'Shop A · Bulgaria', b: 'Shop D · Bulgaria', c: '7 offers, sorted' },
-	  prices: { a: '€1 549', b: '€1 519', c: { bg: 'от €1 499', en: 'from €1 499' }, best: '€1 499' }
+	  de: { a: 'Shop A · Bulgarien', b: 'Shop D · Bulgarien', c: '7 Angebote, sortiert' },
+	  fr: { a: 'Boutique A · Bulgarie', b: 'Boutique D · Bulgarie', c: '7 offres, triées' },
+	  nl: { a: 'Winkel A · Bulgarije', b: 'Winkel D · Bulgarije', c: '7 aanbiedingen, gesorteerd' },
+	  ru: { a: 'Магазин A · Болгария', b: 'Магазин D · Болгария', c: '7 предложений по цене' },
+	  prices: { a: '€1 549', b: '€1 519', c: { bg: 'от €1 499', en: 'from €1 499', de: 'ab €1 499', fr: 'dès €1 499', nl: 'vanaf €1 499', ru: 'от €1 499' }, best: '€1 499' }
 	}
   };
 
   function fill(stage, scope) {
-	var lang = document.documentElement.getAttribute('data-lang') === 'bg' ? 'bg' : 'en';
 	var o = offers[scope];
+	var lang = document.documentElement.getAttribute('data-lang');
+	if (!o[lang]) { lang = 'en'; }
 	var set = function (key, text) { var el = stage.querySelector('[data-v="' + key + '"]'); if (el) { el.textContent = text; } };
 	set('a-name', o[lang].a); set('b-name', o[lang].b); set('c-name', o[lang].c);
 	set('a-price', o.prices.a); set('b-price', o.prices.b); set('c-price', o.prices.c[lang]); set('best-price', o.prices.best);
