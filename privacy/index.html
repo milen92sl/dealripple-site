@@ -41,6 +41,7 @@
 	<tr><td>Държава, език и часова зона на акаунта</td><td>Локално търсене, валута, език на известията</td><td>Договор – чл. 6(1)(б)</td></tr>
 	<tr><td>Списъци, следени продукти (линк, име, снимка, цена), история на цените, правила за известия</td><td>Следене на цените и известия</td><td>Договор – чл. 6(1)(б)</td></tr>
 	<tr><td>Текст на търсенията и намерените оферти</td><td>Показване на резултатите и проследяване на оферта от търсене</td><td>Договор – чл. 6(1)(б)</td></tr>
+	<tr><td>Снимка или баркод при търсене по снимка (по ваш избор)</td><td>Разпознаване на продукта, за да го потърсим. Снимката се изпраща само за разпознаването и не се съхранява. Пазим само разпознатото име, сигурността и времето, като част от историята на търсенията. Баркодът се разчита на устройството и към сървъра отиват само цифрите му.</td><td>Договор – чл. 6(1)(б)</td></tr>
 	<tr><td>Токен за push известия на устройството, платформа (Android/iOS), език</td><td>Изпращане на известия за промени в цените</td><td>Съгласие – чл. 6(1)(а) (разрешение за известия, което можете да оттеглите по всяко време)</td></tr>
 	<tr><td>Приблизително местоположение (само на устройството)</td><td>Определяне на държавата за локалното търсене. Към сървъра изпращаме само код на държавата (напр. „bg“). Координати не изпращаме и не пазим.</td><td>Съгласие – чл. 6(1)(а) (разрешение за местоположение)</td></tr>
 	<tr><td>Данни за абонамента (план, магазин, идентификатор на транзакцията, срок)</td><td>Активиране на платения план</td><td>Договор – чл. 6(1)(б)</td></tr>
@@ -59,6 +60,7 @@
 	<li><strong>Google Firebase Cloud Messaging</strong> (Google Ireland Ltd. / Google LLC): доставка на push известия. Получава токена на устройството и текста на известието.</li>
 	<li><strong>Apple / Google</strong>: доставка на известията до iOS/Android устройството и обработка на абонаментите. Действат като самостоятелни администратори по своите политики.</li>
 	<li><strong>Публични търсачки и онлайн магазини</strong>: при търсене сървърът ни изпраща само текста на търсенето и отваря публичните страници на продуктите. Вашият имейл, идентификатор и IP адрес не се предават.</li>
+	<li><strong>Google Gemini API</strong> (Google LLC): разпознаване на продукта при търсене по снимка. Получава само снимката, без имейл, идентификатор или местоположение, и не я пази по-дълго от нужното за отговора. Google не използва тези снимки за обучение на своите модели.</li>
   </ul>
   <p>Когато данни се предават извън ЕИП (напр. към Google LLC, САЩ), това става въз основа на Рамката за защита на данните ЕС–САЩ или стандартни договорни клаузи.</p>
 
@@ -97,6 +99,7 @@
 	<tr><td>Account country, language and time zone</td><td>Local search, currency, notification language</td><td>Contract – Art. 6(1)(b)</td></tr>
 	<tr><td>Watchlists, tracked products (link, name, image, price), price history, alert rules</td><td>Price tracking and alerts</td><td>Contract – Art. 6(1)(b)</td></tr>
 	<tr><td>Search text and the offers found</td><td>Showing results and tracking an offer from a search</td><td>Contract – Art. 6(1)(b)</td></tr>
+	<tr><td>A photo or barcode when you search by photo (your choice)</td><td>Recognising the product so we can search for it. The photo is sent only for recognition and is not stored. We keep only the recognised name, its confidence and the time, as part of your search history. Barcodes are read on the device and only their digits reach our server.</td><td>Contract – Art. 6(1)(b)</td></tr>
 	<tr><td>Device push token, platform (Android/iOS), language</td><td>Sending price change notifications</td><td>Consent – Art. 6(1)(a) (notification permission, which you can withdraw at any time)</td></tr>
 	<tr><td>Approximate location (on the device only)</td><td>Detecting your country for local search. Only a country code (e.g. “bg”) is sent to our server; coordinates are never sent or stored.</td><td>Consent – Art. 6(1)(a) (location permission)</td></tr>
 	<tr><td>Subscription data (plan, store, transaction identifier, expiry)</td><td>Unlocking the paid plan</td><td>Contract – Art. 6(1)(b)</td></tr>
@@ -115,6 +118,7 @@
 	<li><strong>Google Firebase Cloud Messaging</strong> (Google Ireland Ltd. / Google LLC): push notification delivery. Receives the push token and the notification text.</li>
 	<li><strong>Apple / Google</strong>: delivery of notifications to your device and subscription processing, as independent controllers under their own policies.</li>
 	<li><strong>Public search engines and online shops</strong>: when you search, our server sends only the search text and opens public product pages. Your email, identifier and IP address are not passed on.</li>
+	<li><strong>Google Gemini API</strong> (Google LLC): product recognition when you search by photo. It receives only the photo, without your email, identifier or location, and keeps it no longer than needed to answer. Google does not use these photos to train its models.</li>
   </ul>
   <p>Transfers outside the EEA (e.g. to Google LLC, USA) rely on the EU–US Data Privacy Framework or Standard Contractual Clauses.</p>
 
