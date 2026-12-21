@@ -1,6 +1,6 @@
 (function () {
   var key = 'dr-lang';
-  var langs = ['bg', 'en', 'de', 'fr', 'nl', 'ru'];
+  var langs = ['bg', 'en', 'de', 'fr', 'nl', 'ro', 'ru'];
   var known = function (value) { return langs.indexOf(value) >= 0; };
   var query = new URLSearchParams(window.location.search).get('lang');
   var lang = known(query) ? query : null;
@@ -62,8 +62,9 @@
 	  de: { a: 'Shop A · Bulgarien', b: 'Shop B · Deutschland', c: '12 Angebote, sortiert' },
 	  fr: { a: 'Boutique A · Bulgarie', b: 'Boutique B · Allemagne', c: '12 offres, triées' },
 	  nl: { a: 'Winkel A · Bulgarije', b: 'Winkel B · Duitsland', c: '12 aanbiedingen, gesorteerd' },
+	  ro: { a: 'Magazin A · Bulgaria', b: 'Magazin B · Germania', c: '12 oferte, sortate' },
 	  ru: { a: 'Магазин A · Болгария', b: 'Магазин B · Германия', c: '12 предложений по цене' },
-	  prices: { a: '€1 549', b: '€1 499', c: { bg: 'от €1 449', en: 'from €1 449', de: 'ab €1 449', fr: 'dès €1 449', nl: 'vanaf €1 449', ru: 'от €1 449' }, best: '€1 449' }
+	  prices: { a: '€1 549', b: '€1 499', c: { bg: 'от €1 449', en: 'from €1 449', de: 'ab €1 449', fr: 'dès €1 449', nl: 'vanaf €1 449', ro: 'de la €1 449', ru: 'от €1 449' }, best: '€1 449' }
 	},
 	local: {
 	  bg: { a: 'Магазин А · България', b: 'Магазин Г · България', c: '7 оферти, подредени' },
@@ -71,8 +72,9 @@
 	  de: { a: 'Shop A · Bulgarien', b: 'Shop D · Bulgarien', c: '7 Angebote, sortiert' },
 	  fr: { a: 'Boutique A · Bulgarie', b: 'Boutique D · Bulgarie', c: '7 offres, triées' },
 	  nl: { a: 'Winkel A · Bulgarije', b: 'Winkel D · Bulgarije', c: '7 aanbiedingen, gesorteerd' },
+	  ro: { a: 'Magazin A · Bulgaria', b: 'Magazin D · Bulgaria', c: '7 oferte, sortate' },
 	  ru: { a: 'Магазин A · Болгария', b: 'Магазин D · Болгария', c: '7 предложений по цене' },
-	  prices: { a: '€1 549', b: '€1 519', c: { bg: 'от €1 499', en: 'from €1 499', de: 'ab €1 499', fr: 'dès €1 499', nl: 'vanaf €1 499', ru: 'от €1 499' }, best: '€1 499' }
+	  prices: { a: '€1 549', b: '€1 519', c: { bg: 'от €1 499', en: 'from €1 499', de: 'ab €1 499', fr: 'dès €1 499', nl: 'vanaf €1 499', ro: 'de la €1 499', ru: 'от €1 499' }, best: '€1 499' }
 	}
   };
 
