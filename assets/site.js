@@ -1,6 +1,6 @@
 (function () {
   var key = 'dr-lang';
-  var langs = ['bg', 'en', 'de', 'fr', 'nl', 'ro', 'ru'];
+  var langs = ['bg', 'en', 'de', 'fr', 'nl', 'ro', 'ru', 'it', 'es', 'pl', 'el'];
   var known = function (value) { return langs.indexOf(value) >= 0; };
   var query = new URLSearchParams(window.location.search).get('lang');
   var lang = known(query) ? query : null;
@@ -64,7 +64,11 @@
 	  nl: { a: 'Winkel A · Bulgarije', b: 'Winkel B · Duitsland', c: '12 aanbiedingen, gesorteerd' },
 	  ro: { a: 'Magazin A · Bulgaria', b: 'Magazin B · Germania', c: '12 oferte, sortate' },
 	  ru: { a: 'Магазин A · Болгария', b: 'Магазин B · Германия', c: '12 предложений по цене' },
-	  prices: { a: '€1 549', b: '€1 499', c: { bg: 'от €1 449', en: 'from €1 449', de: 'ab €1 449', fr: 'dès €1 449', nl: 'vanaf €1 449', ro: 'de la €1 449', ru: 'от €1 449' }, best: '€1 449' }
+	  it: { a: 'Negozio A · Bulgaria', b: 'Negozio B · Germania', c: '12 offerte, ordinate' },
+	  es: { a: 'Tienda A · Bulgaria', b: 'Tienda B · Alemania', c: '12 ofertas, ordenadas' },
+	  pl: { a: 'Sklep A · Bułgaria', b: 'Sklep B · Niemcy', c: '12 ofert, posortowane' },
+	  el: { a: 'Κατάστημα A · Βουλγαρία', b: 'Κατάστημα B · Γερμανία', c: '12 προσφορές, ταξινομημένες' },
+	  prices: { a: '€1 549', b: '€1 499', c: { bg: 'от €1 449', en: 'from €1 449', de: 'ab €1 449', fr: 'dès €1 449', nl: 'vanaf €1 449', ro: 'de la €1 449', ru: 'от €1 449', it: 'da €1 449', es: 'desde €1 449', pl: 'od €1 449', el: 'από €1 449' }, best: '€1 449' }
 	},
 	local: {
 	  bg: { a: 'Магазин А · България', b: 'Магазин Г · България', c: '7 оферти, подредени' },
@@ -74,7 +78,11 @@
 	  nl: { a: 'Winkel A · Bulgarije', b: 'Winkel D · Bulgarije', c: '7 aanbiedingen, gesorteerd' },
 	  ro: { a: 'Magazin A · Bulgaria', b: 'Magazin D · Bulgaria', c: '7 oferte, sortate' },
 	  ru: { a: 'Магазин A · Болгария', b: 'Магазин D · Болгария', c: '7 предложений по цене' },
-	  prices: { a: '€1 549', b: '€1 519', c: { bg: 'от €1 499', en: 'from €1 499', de: 'ab €1 499', fr: 'dès €1 499', nl: 'vanaf €1 499', ro: 'de la €1 499', ru: 'от €1 499' }, best: '€1 499' }
+	  it: { a: 'Negozio A · Bulgaria', b: 'Negozio D · Bulgaria', c: '7 offerte, ordinate' },
+	  es: { a: 'Tienda A · Bulgaria', b: 'Tienda D · Bulgaria', c: '7 ofertas, ordenadas' },
+	  pl: { a: 'Sklep A · Bułgaria', b: 'Sklep D · Bułgaria', c: '7 ofert, posortowane' },
+	  el: { a: 'Κατάστημα A · Βουλγαρία', b: 'Κατάστημα D · Βουλγαρία', c: '7 προσφορές, ταξινομημένες' },
+	  prices: { a: '€1 549', b: '€1 519', c: { bg: 'от €1 499', en: 'from €1 499', de: 'ab €1 499', fr: 'dès €1 499', nl: 'vanaf €1 499', ro: 'de la €1 499', ru: 'от €1 499', it: 'da €1 499', es: 'desde €1 499', pl: 'od €1 499', el: 'από €1 499' }, best: '€1 499' }
 	}
   };
 
