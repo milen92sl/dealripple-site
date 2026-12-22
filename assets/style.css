@@ -123,6 +123,7 @@ header.site .bar {
   background: #14163d; border: 1px solid var(--glass-line);
   -webkit-backdrop-filter: blur(20px) saturate(150%); backdrop-filter: blur(20px) saturate(150%);
   box-shadow: 0 18px 40px rgba(4, 6, 24, .55);
+  max-height: calc(100vh - 100px); overflow-y: auto; overscroll-behavior: contain;
 }
 .lang-menu button {
   display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; cursor: pointer;
@@ -588,4 +589,8 @@ html[data-lang="de"] [data-l]:not([data-l="de"]):not(.l-fb),
 html[data-lang="fr"] [data-l]:not([data-l="fr"]):not(.l-fb),
 html[data-lang="nl"] [data-l]:not([data-l="nl"]):not(.l-fb),
 html[data-lang="ro"] [data-l]:not([data-l="ro"]):not(.l-fb),
-html[data-lang="ru"] [data-l]:not([data-l="ru"]):not(.l-fb) { display: none !important; }
+html[data-lang="ru"] [data-l]:not([data-l="ru"]):not(.l-fb),
+html[data-lang="it"] [data-l]:not([data-l="it"]):not(.l-fb),
+html[data-lang="es"] [data-l]:not([data-l="es"]):not(.l-fb),
+html[data-lang="pl"] [data-l]:not([data-l="pl"]):not(.l-fb),
+html[data-lang="el"] [data-l]:not([data-l="el"]):not(.l-fb) { display: none !important; }
