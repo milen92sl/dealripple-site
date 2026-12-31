@@ -96,6 +96,8 @@ header.site .bar {
   box-shadow: 0 10px 30px rgba(4, 6, 24, .35);
 }
 .brand { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 800; font-size: 18px; letter-spacing: -.01em; }
+.brand .name { display: flex; flex-direction: column; line-height: 1.15; }
+.brand .name small { font-size: 11px; font-weight: 600; letter-spacing: 0; color: var(--muted); white-space: nowrap; }
 .brand:hover { text-decoration: none; color: #fff; }
 .brand img { width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--glass-line); box-shadow: 0 6px 18px rgba(124,108,255,.35); }
 
@@ -250,6 +252,11 @@ section { margin-bottom: 110px; scroll-margin-top: 100px; }
 .kicker { font-size: 12px; font-weight: 800; letter-spacing: .16em; color: var(--accent-2); text-transform: uppercase; }
 .sec-head h2, .split h2 { font-size: clamp(28px, 3.4vw, 42px); line-height: 1.12; letter-spacing: -.02em; margin: 12px 0 14px; font-weight: 800; }
 .sec-head p, .split .lead { color: var(--muted); font-size: 17px; margin: 0; }
+
+.why { max-width: 760px; margin: 0 auto 72px; padding: 0; text-align: center; }
+.why h2 { font-size: clamp(28px, 3.4vw, 42px); line-height: 1.12; letter-spacing: -.02em; margin: 0 0 16px; font-weight: 800; text-wrap: balance; }
+.why p { color: var(--muted); font-size: 18px; margin: 0; text-wrap: pretty; }
+.why .answer { color: var(--text); font-weight: 700; margin-top: 14px; }
 
 .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .feature { padding: 28px; transition: transform .3s, border-color .3s; }
@@ -475,6 +482,7 @@ footer.site .copy { width: 100%; display: flex; flex-wrap: wrap; justify-content
 .s-cam { width: 32px; height: 32px; border-radius: 11px; display: grid; place-items: center; flex: none;
   background: var(--accent); color: #fff; box-shadow: 0 0 16px rgba(124,108,255,.7); animation: p-cam 9s ease-in-out infinite; }
 .s-search .s-cam svg { width: 17px; height: 17px; color: #fff; }
+.s-mic { width: 24px; height: 32px; display: grid; place-items: center; flex: none; animation: s-searching 9s ease-in-out infinite; }
 .p-q { position: relative; display: block; height: 18px; }
 .p-q i { position: absolute; left: 0; right: 0; top: 0; font-style: normal; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .p-ph { color: var(--faint); animation: s-searching 9s ease-in-out infinite; }
@@ -594,3 +602,7 @@ html[data-lang="it"] [data-l]:not([data-l="it"]):not(.l-fb),
 html[data-lang="es"] [data-l]:not([data-l="es"]):not(.l-fb),
 html[data-lang="pl"] [data-l]:not([data-l="pl"]):not(.l-fb),
 html[data-lang="el"] [data-l]:not([data-l="el"]):not(.l-fb) { display: none !important; }
+
+/* Small phones: the longest subtitle (Bulgarian) still fits beside the language menu. */
+@media (max-width: 420px) { .bar { gap: 8px; } .brand { gap: 8px; } .brand img { width: 32px; height: 32px; } .brand .name small { font-size: 10px; } }
+@media (max-width: 374px) { .brand .name small { font-size: 9px; } .brand img { width: 28px; height: 28px; } }
