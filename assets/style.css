@@ -96,6 +96,8 @@ header.site .bar {
   box-shadow: 0 10px 30px rgba(4, 6, 24, .35);
 }
 .brand { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 800; font-size: 18px; letter-spacing: -.01em; }
+.brand .name { display: flex; flex-direction: column; line-height: 1.15; }
+.brand .name small { font-size: 11px; font-weight: 600; letter-spacing: 0; color: var(--muted); white-space: nowrap; }
 .brand:hover { text-decoration: none; color: #fff; }
 .brand img { width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--glass-line); box-shadow: 0 6px 18px rgba(124,108,255,.35); }
 
@@ -600,3 +602,7 @@ html[data-lang="it"] [data-l]:not([data-l="it"]):not(.l-fb),
 html[data-lang="es"] [data-l]:not([data-l="es"]):not(.l-fb),
 html[data-lang="pl"] [data-l]:not([data-l="pl"]):not(.l-fb),
 html[data-lang="el"] [data-l]:not([data-l="el"]):not(.l-fb) { display: none !important; }
+
+/* Small phones: the longest subtitle (Bulgarian) still fits beside the language menu. */
+@media (max-width: 420px) { .bar { gap: 8px; } .brand { gap: 8px; } .brand img { width: 32px; height: 32px; } .brand .name small { font-size: 10px; } }
+@media (max-width: 374px) { .brand .name small { font-size: 9px; } .brand img { width: 28px; height: 28px; } }
