@@ -383,6 +383,8 @@ section { margin-bottom: 110px; scroll-margin-top: 100px; }
 .plan ul { list-style: none; padding: 0; margin: 14px 0 0; }
 .plan li { display: flex; gap: 10px; margin: 10px 0; color: var(--text); font-size: 15px; }
 .plan li::before { content: ""; flex: none; width: 18px; height: 18px; margin-top: 3px; border-radius: 50%; background: var(--accent-soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23A5A0FF' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center / 11px no-repeat; }
+.plan li.no { color: var(--muted); }
+.plan li.no::before { background: rgba(255, 255, 255, .06) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%239A9CB8' stroke-width='3.4' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E") center / 10px no-repeat; }
 .plan.featured { border-color: rgba(165,160,255,.6); background: linear-gradient(160deg, rgba(124,108,255,.28), rgba(255,255,255,.05)); box-shadow: var(--shadow), 0 0 0 1px rgba(165,160,255,.25), 0 20px 60px rgba(124,108,255,.3); }
 .plan .ribbon { position: absolute; top: 18px; right: 18px; font-size: 11px; font-weight: 800; letter-spacing: .06em; padding: 5px 11px; border-radius: 999px; background: var(--teal); color: #06261F; }
 .plans-note { text-align: center; color: var(--faint); font-size: 13px; margin: 22px auto 0; max-width: 640px; }
