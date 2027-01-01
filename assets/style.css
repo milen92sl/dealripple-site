@@ -374,8 +374,8 @@ section { margin-bottom: 110px; scroll-margin-top: 100px; }
 .fair p { margin: 0; color: var(--muted); }
 
 /* Plans */
-.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; align-items: stretch; }
-.plan { padding: 30px 28px; display: flex; flex-direction: column; position: relative; }
+.plans { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; align-items: stretch; }
+.plan { padding: 28px 22px; display: flex; flex-direction: column; position: relative; }
 .plan h3 { margin: 0; font-size: 20px; }
 .plan .price { margin: 14px 0 4px; font-size: 38px; font-weight: 800; letter-spacing: -.02em; }
 .plan .price small { font-size: 15px; color: var(--muted); font-weight: 600; letter-spacing: 0; }
